@@ -1,0 +1,10 @@
+﻿{
+	"Name": "DesertFestivalCactusShop",
+	"Author": "Eepy",
+	"Version": "1.0.1",
+	"Description": "Additional Cacti from Cactus Guy",
+	"UniqueID": "Eepy.DesertFestivalCactusShop",
+	"EntryDLL": "DesertFestivalCactusShop.dll",
+	"MinimumApiVersion": "4.0.0",
+	"UpdateKeys": [ "Nexus:56333"]
+}
